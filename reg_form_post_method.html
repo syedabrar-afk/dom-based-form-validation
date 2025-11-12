@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form with Post method</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <h1>Registration Form - POST method</h1>
+
+    <form action="#" method="post" class="card">
+        <div class="user-input">
+            <label for="fullName">Full Name</label>
+            <input type="text" placeholder="Example - John Doe" id="fullName" name="fullName">
+        </div>
+        <div class="user-input">
+            <label for="email">Email</label>
+            <input type="email" placeholder="johndoe@example.com" id="email" name="email">
+        </div>
+        <div class="user-input">
+            <label for="username">Username</label>
+            <input type="text" placeholder="Example - John_star23" id="username" name="username">
+        </div>
+        <div class="user-input">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password">
+        </div>
+        <div class="user-input">
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" id="confirmPassword" name="confirmPassword">
+        </div>
+        <div class="user-input">
+            <label for="gender">Gender</label>
+            <div class="radio-input">
+                <input type="radio" id="gender" name="gender" value="male"> <p>male</p>
+            </div>
+            <div class="radio-input">
+                <input type="radio" id="gender" name="gender" value="female"> <p>female</p>
+            </div>
+        </div>
+        <div class="user-input">
+            <label for="course">Select a course</label>
+            <select name="course" id="course">
+                <option value="cs">Cyber Security</option>
+                <option value="ai">Artifitial Intelligence</option>
+                <option value="ml">Machine Learning</option>
+                <option value="bc">Blockchain</option>
+            </select>
+        </div>
+        <div class="user-input">
+            <label for="profile">Upload a profile pic</label>
+            <input type="file" name="profile" id="profile">
+        </div>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
